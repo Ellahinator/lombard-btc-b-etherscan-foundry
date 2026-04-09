@@ -1,0 +1,14 @@
+{
+  "asset_name": "BTC.b",
+  "address": "0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072",
+  "etherscan_url": "https://etherscan.io/address/0xB0F70C0bD6FD87dbEb7C10dC692a2a6106817072#code",
+  "contract_name": "TransparentUpgradeableProxy",
+  "compiler_version": "v0.8.24+commit.e11b9ed9",
+  "implementation_address": "0x6be197c89104335dcb026b28eb3ae08ab83af7b3",
+  "file_count": 229,
+  "foundry_build": {
+    "status": "success",
+    "exit_code": 0,
+    "summary_tail": "   |              ^^^^^^^^^^^^^^^^^^^^^^^^ help: consider using: `_contextInitUnchained`\n   |\n   = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function\n\nnote[asm-keccak256]: use of inefficient hashing mechanism; consider using inline assembly\n   --> src/contracts/LBTC/NativeLBTC.sol:492:30\n    |\n492 |         bytes32 legacyHash = keccak256(payload[4:]); // TODO: remove when bascule support sha256\n    |                              ^^^^^^^^^^^^^^^^^^^^^^\n    |\n    = help: https://book.getfoundry.sh/reference/forge/forge-lint#asm-keccak256\n\nnote[mixed-case-function]: function names should use mixedCase\n  --> src/@openzeppelin/contracts-upgradeable/access/extensions/AccessControlDefaultAdminRulesUpgradeable.sol:72:14\n   |\n72 |     function __AccessControlDefaultAdminRules_init_unchained(uint48 initialDelay, address initialDefaultAdmin) internal onlyInitiali...\n   |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ help: consider using: `_accessControlDefaultAdminRulesInitUnchained`\n   |\n   = help: https://book.getfoundry.sh/reference/forge/forge-lint#mixed-case-function\n"
+  }
+}
